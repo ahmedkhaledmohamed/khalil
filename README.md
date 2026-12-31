@@ -59,6 +59,8 @@ python3 cli.py   # interactive REPL mode
 
 ## Architecture
 
+An optional [PM AI Partner evidence-review preview](docs/architecture/pm-evidence-review-preview.md) validates a single proposed Hub artifact path offline; it is not an executable skill or authorization.
+
 ```
 Channels (Telegram, Slack, Discord, WhatsApp)
        │

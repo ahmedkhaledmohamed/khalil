@@ -33,3 +33,5 @@ C4Component
   Rel(recovery, graphRunner, "Reclaims safe nodes and blocks ambiguous writes")
   Rel(policy, channels, "Requests approval for protected actions")
 ```
+
+The optional [PM evidence-review preview](pm-evidence-review-preview.md) is outside these runtime paths. It cannot produce an ActionRequest or change approval state.
